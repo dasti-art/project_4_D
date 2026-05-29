@@ -1,0 +1,23 @@
+body {
+    font-family: sans-serif;
+    background: linear-gradient(to bottom, #7e609e,#e92fb8);
+}
+
+h1 {
+    text-align: center;
+}
+
+img {
+    width:250px;
+    height:250px;
+}
+p{
+    font-family: "Akt", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.r{
+    text-align: center;
+}
